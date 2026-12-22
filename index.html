@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#14110f" />
   <title>Lucerna · Tu luz para leer</title>
+  <style>html{background:#14110f}</style>
+  <script>
+    /* Si falta un archivo (la página guardada es de una versión anterior), recarga una vez con la versión nueva. */
+    addEventListener('error',function(e){var t=e.target,u=t&&(t.src||t.href)||'';if(String(u).indexOf('/assets/')<0)return;try{if(+sessionStorage.getItem('lucerna.recarga')>Date.now()-60000)return;sessionStorage.setItem('lucerna.recarga',Date.now())}catch(x){return}location.replace(location.pathname+'?r='+Date.now()+location.hash)},true)
+  </script>
   <link rel="icon" href="/lucerna/icono.svg" type="image/svg+xml" />
   <link rel="manifest" href="/lucerna/manifest.webmanifest" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -13,9 +18,9 @@
   <link rel="apple-touch-icon" href="/lucerna/icono-192.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <script type="module" crossorigin src="/lucerna/assets/index-Bx0t_hoN.js"></script>
-  <link rel="stylesheet" crossorigin href="/lucerna/assets/index-DkXxcSAR.css">
+  <link rel="stylesheet" crossorigin href="/lucerna/assets/index-DkXxcSAR-2.css">
 </head>
 <body>
   <div id="app"></div>
